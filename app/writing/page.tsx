@@ -3,6 +3,11 @@ import WritingShell from "@/components/WritingShell";
 
 const posts = [
   {
+    slug: "does-ai-enable-everything",
+    title: "Does AI Enable Everything?",
+    date: "Issue 008 — December 20, 2026",
+  },
+  {
     slug: "scums-wish",
     title: "Wanting Someone Isn't Loving Them",
     date: "Issue 007 — November 19, 2026",
